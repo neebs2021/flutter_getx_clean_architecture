@@ -1,0 +1,41 @@
+name: getx_clean_arch_template
+description: "GetX Clean Arch Template - A Flutter application."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  get: ^4.6.6
+  
+  # Routing
+  go_router: ^14.0.0
+  
+  # HTTP Client
+  dio: ^5.3.0
+
+  
+  # Local Storage
+  get_storage: ^2.1.1
+
+  # JSON Serialization
+  json_annotation: ^4.8.1
+
+  # Command line arguments
+  args: ^2.4.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # JSON Serialization
+  json_serializable: ^6.7.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
