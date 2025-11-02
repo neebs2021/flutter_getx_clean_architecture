@@ -28,7 +28,10 @@ lib/
 │   │   ├── app_dimensions.dart     # Dimension constants
 │   │   └── app_strings.dart        # String constants
 │   ├── datasources/
-│   │   └── http_client.dart        # Shared HTTP client
+│   │   ├── local/                  # Local data sources
+│   │   └── remote/                 # Remote data sources
+│   │       ├── http_client.dart    # Shared HTTP client
+│   │       └── remote_database.dart # Remote database client
 │   ├── errors/
 │   │   ├── exceptions.dart         # Custom exceptions
 │   │   └── failures.dart           # Failure types
@@ -69,8 +72,8 @@ lib/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd flutter_getx_template
+   git clone https://github.com/neebs2021/flutter_getx_clean_architecture
+   cd flutter_getx_clean_architecture
    ```
 
 2. **Install dependencies**
